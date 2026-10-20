@@ -1,0 +1,5 @@
+# Keep data files byte-identical (README lists SHA-256 hashes)
+*.csv -text
+*.json -text
+*.pdf binary
+*.png binary

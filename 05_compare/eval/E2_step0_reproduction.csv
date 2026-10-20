@@ -1,0 +1,9 @@
+item,value
+rows (reference / rebuilt),"136,032 / 136,032"
+same keys and order,True
+volume rows that differ,0
+speed rows that differ,"2,019 (1.5%)"
+  of which inside 07:00-21:00,533 on 14 dates
+  by detector,"78: 292, 84: 411, 137: 250, 139: 1066"
+max speed difference (mi/h),45.7
+other fields that differ,0

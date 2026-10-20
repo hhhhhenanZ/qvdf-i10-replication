@@ -1,0 +1,15 @@
+group,quantity,unit,observed,qvdf,kind
+inputs,link length L,mi,1.14,,given
+inputs,GP lanes,,4.0,,given
+inputs,capacity C (S3 fit),veh/h/lane,1816.525117382593,,fitted on all days
+inputs,cutoff v_co = 0.7 v_f,mi/h,48.99999999999999,,rule
+inputs,"demand D in [t0, t3]",veh/lane,5611.75,,observed counts
+inputs,D/C,h,3.089277404589867,,observed / fitted
+episode,onset t0,clock,14:15,,observed (smoothed speed)
+episode,minimum-speed time t2,h,18.0,,observed
+episode,clearance t3,clock,19:15,,observed
+outputs,congestion duration P,h,5.0,4.932315850788118,independent of the estimate
+outputs,minimum speed v(t2),mi/h,12.4166666674,11.708134700171913,observed (smoothed)
+outputs,discharge mu = D/P,veh/h/lane,1122.35,1137.7515491233833,algebraic: mu_hat/mu = P_obs/P_hat
+outputs,peak delay w(t2) vs cutoff,min,4.112806464542479,4.446173626947905,derived from speed
+outputs,mean speed in congestion,mi/h,23.18750000005,18.15666830820152,different definitions

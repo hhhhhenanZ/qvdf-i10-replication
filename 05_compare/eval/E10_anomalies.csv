@@ -1,0 +1,13 @@
+check,value,note
+detector-days in per-day table,1275,"R1 Table 6 total 1,275"
+  with P > 0,992,R1 Table 6: 992
+"  admitted to the f_d, n fit (P <= mean + 1 sd per detector)",881,P > 0 and P <= mean + 1 sd
+detector-days with fewer than 56 intervals (07:00-21:00),157,smallest 12
+  of which P > 0,107,
+  of which admitted to the fit,97,
+P > 0 records touching 07:00 or 21:00,6,censored at the analysis window
+P > 0 records with mu_hat = D/P_hat above C,8,"forward profile caps mu at C, daily fit does not"
+"detector 84, 2016-05-08: P_obs (h), mean flow, mu_hat","0.75, 3.33, 3319",C = 1817
+td_speed_ratio output: header columns / row columns,60 / 59,header has one more column than the rows (rows have no weekday)
+error_cd = inf rows (P_obs = 0),283,percentage error undefined at zero duration
+"alpha = 8/15 f_p f_d^s, beta = n s (max abs residual)","1.1e-16, 0.0e+00",identity holds

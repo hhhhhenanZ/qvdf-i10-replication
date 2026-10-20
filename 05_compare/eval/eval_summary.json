@@ -1,0 +1,23 @@
+{
+ "alpha_beta_identity_max_abs": [
+  1.1102230246251565e-16,
+  0.0
+ ],
+ "table8_max_abs_diff": {
+  "DC": 0.004986294719929507,
+  "P": 0.004988294511076852,
+  "v_t2": 0.004123520705825001,
+  "v_bar": 0.004972241927564625
+ },
+ "table8_max_rel_diff_gamma": 0.0010346813584264905,
+ "trace": {
+  "detector": 84,
+  "date": "5/31/2016"
+ },
+ "detector_days": 1275,
+ "positive": 992,
+ "fit_sample": 881,
+ "mu_over_C": 8,
+ "incomplete": 157,
+ "boundary": 6
+}
