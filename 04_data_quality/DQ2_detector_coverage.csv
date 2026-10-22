@@ -1,0 +1,5 @@
+detector,weekday_dates_with_data,removed_by_outlier_screen,detector_days_used,days_with_dropped_intervals,fewest_intervals,intervals_per_full_day,days_in_fit_table
+139,228,25,203,11,26,40,203
+84,246,26,220,20,4,40,220
+78,246,25,221,17,24,40,221
+137,246,25,221,19,24,40,221

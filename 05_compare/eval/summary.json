@@ -1,0 +1,13 @@
+{
+ "alpha_beta_identity_max_abs": [
+  1.1102230246251565e-16,
+  2.220446049250313e-16
+ ],
+ "detector_days": 865,
+ "congested_days": 864,
+ "t2_lag_vs_raw_minimum_median_min": 30.0,
+ "t2_lag_vs_raw_minimum_p25_p75_min": [
+  15.0,
+  45.0
+ ]
+}
